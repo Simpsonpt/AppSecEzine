@@ -1,3 +1,28 @@
+# It's the End!
+
+I didn't know it at the time, but issue #612 of AppSec Ezine would be the last one.
+
+On November 14th, 2025, I published the final edition of this project. On that same day, I lost my sister, and with her, a part of myself. It turned my world upside down and made me put everything into perspective.
+
+I've spent the past year trying to find my footing again, reflecting on this project, life, and everything around me. I've come to realize that, as much as this project means to me, I no longer have what it takes to give it the time, energy, and dedication it deserves. It's time to bring it to an end.
+
+To everyone who reached out to me about the project over the past year, I'm truly sorry for my silence. Please know that your messages meant a lot to me. The truth is, I simply didn't know what to say.
+
+For the past 11 years, I've tried to keep up with this massive, ever-changing and seemingly unstoppable world of information security. Week after week, I did my best to read, compile, and share what I believed could be useful to our work, our hobbies, or simply to satisfy that inner curiosity about how things work behind the scenes.
+
+Along the way, I've had the pleasure of meeting incredible people, getting an early look at novel research, connecting the dots between discoveries, and witnessing the evolution of techniques and emerging trends. It was an incredibly rewarding experience, but also a demanding one.
+
+None of this would have been possible without the generosity of everyone who shared their knowledge, ideas, discoveries, and research with the world. To every author whose work made it into these 612 issues, thank you for sharing what you've learned.
+
+To everyone who joined me on this journey, thank you for your recognition, encouragement and support. It meant more to me than you probably realize. It's been a hell of a ride, and I'm grateful to have shared it with all of you.
+
+
+Thank you for everything.
+
+Stay curious.
+
+SiMpS0N
+
 # AppSec Ezine
 
 Raising awareness towards the prevention of security risks is challenging. Most people are unaware of or just don’t have access to the right information. Keeping up the pace in the tech world is a golden rule. If you are not ready to deal with security issues, you are heading in the wrong direction.
